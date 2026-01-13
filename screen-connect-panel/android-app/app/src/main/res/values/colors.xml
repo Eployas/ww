@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#3B82F6</color>
+    <color name="primary_dark">#2563EB</color>
+    <color name="primary_light">#60A5FA</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#3B82F6</color>
+    <color name="accent_purple">#A855F7</color>
+    <color name="accent_green">#22C55E</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_orange">#F97316</color>
+    <color name="accent_cyan">#06B6D4</color>
+
+    <!-- Background Colors -->
+    <color name="background">#0A0A0F</color>
+    <color name="background_secondary">#12121A</color>
+    <color name="card_background">#15151F</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A0A0B0</color>
+    <color name="text_muted">#606070</color>
+
+    <!-- UI Colors -->
+    <color name="divider">#2A2A3A</color>
+    <color name="border">#3A3A4A</color>
+    <color name="input_background">#1A1A25</color>
+
+    <!-- Status Colors -->
+    <color name="status_connected">#22C55E</color>
+    <color name="status_disconnected">#EF4444</color>
+    <color name="status_streaming">#3B82F6</color>
+
+    <!-- Common Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#3B82F6</color>
+    <color name="gradient_end">#A855F7</color>
+</resources>

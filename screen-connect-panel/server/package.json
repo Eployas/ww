@@ -1,0 +1,25 @@
+{
+  "name": "screen-connect-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for Screen Connect Panel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "websocket",
+    "screen-mirror",
+    "server"
+  ],
+  "author": "ScreenConnect",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
